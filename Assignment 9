@@ -1,9 +1,10 @@
+// Changing Destination of File
 
 #include <stdio.h>
 #include <stdlib.h>
 
 int main()
-{
+
     FILE *source, *destination;
     char sourceFile[100], destFile[100];
     char ch;
