@@ -1,0 +1,22 @@
+//BASIC CODE
+#include<stdio.h>
+int main()
+{
+printf("Hello World!");
+
+return 0;
+
+}
+
+
+START
+
+open google click on the sign-in option 
+1. if u have already signed in using your email and password ---> enter your email 
+2. if not signed in click on create an account ---> a.enter your name
+                                                    b.your desired email address and your password 
+3.your new account will be created now just click on sign in again and then enter the email and password u created 
+(you have succesfully logged in in your gmail account )
+
+STOP
+
